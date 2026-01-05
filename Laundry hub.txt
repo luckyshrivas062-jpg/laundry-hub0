@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Laundry Hub Indore</title>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif; /* Clean sans-serif font */
+        }
+        .hero-bg {
+            background-color: #3b82f6; /* Blue background */
+        }
+        .btn-blue {
+            background-color: #3b82f6;
+            color: white;
+        }
+        .btn-blue:hover {
+            background-color: #2563eb;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .floating-btn {
+            position: fixed;
+            right: 20px;
+            z-index: 1000;
+        }
+        .call-btn {
+            bottom: 100px;
+        }
+        .whatsapp-btn {
+            bottom: 40px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md py-4 px-6 flex justify-between items-center">
+        <div class="text-2xl font-bold text-gray-800">The Laundry Hub Indore</div>
+        <div class="hidden md:flex space-x-6">
+            <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+            <a href="#" class="text-gray-700 hover:text-blue-600">Services</a>
+        </div>
+        <button class="btn-blue px-4 py-2 rounded-lg font-semibold">Book Now</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 px-6 text-center">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">Indore’s Trusted Laundry Service</h1>
+        <p class="text-xl md:text-2xl">Ab kapde dhone ki chinta chhodo! Hum hain na.</p>
+    </section>
+
+    <!-- Service Cards -->
+    <section class="py-16 px-6 bg-gray-50">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-md card-hover text-center">
+                <i class="fas fa-tshirt text-4xl text-blue-600 mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-2">Wash & Fold</h3>
+                <p class="text-gray-600">Starting from ₹49/kg.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md card-hover text-center">
+                <i class="fas fa-iron text-4xl text-blue-600 mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-2">Wash & Iron</h3>
+                <p class="text-gray-600">Starting from ₹99/kg.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md card-hover text-center">
+                <i class="fas fa-tie text-4xl text-blue-600 mb-4"></i>
+                <h3 class="text-2xl font-semibold mb-2">Dry Cleaning</h3>
+                <p class="text-gray-600">Starting from ₹59/piece.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="py-16 px-6 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8">Schedule a Pickup</h2>
+            <div class="bg-white p-8 rounded-lg shadow-md">
+                <form class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-left text-gray-700">Name</label>
+                        <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                    </div>
+                    <div>
+                        <label for="phone" class="block text-left text-gray-700">Phone Number</label>
+                        <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                    </div>
+                    <div>
+                        <label for="address" class="block text-left text-gray-700">Address</label>
+                        <textarea id="address" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+                    </div>
+                    <button type="submit" class="btn-blue px-6 py-3 rounded-lg font-semibold w-full">Submit Order</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-6 text-center">
+        <p class="mb-2">Indore, Madhya Pradesh</p>
+        <p>Contact: 9993677025</p>
+    </footer>
+
+    <!-- Contact Sidebar (Floating Buttons) -->
+    <div class="floating-btn">
+        <a href="tel:9993677025" class="call-btn bg-blue-600 text-white p-4 rounded-full shadow-lg hover:bg-blue-700">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://wa.me/9993677025" class="whatsapp-btn bg-green-600 text-white p-4 rounded-full shadow-lg hover:bg-green-700">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+</body>
+</html>
